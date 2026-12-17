@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-020218-B72D-DeeperWetzelChordTrimCoversEveryUnitArc",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f2e5d4c8f77992c06c2bb427bba079ef79eef85fd98f519b8d09c16f9edab655",
+      "source": {
+        "revision": "e1971a0afa491e8837f0b9ee7b9736769e01663f",
+        "path": "README.md",
+        "sha256": "11beba93d8240ea9c2f63c81f4bd27a0856846ceeac646c9de51681153a94f43",
+        "authors": [
+          "Chatchawan Panraksa",
+          "Wacharin Wichiramala"
+        ],
+        "locator": "Section 6.2, Open Problem 6.7, final question, p. 20.",
+        "prior_credit": "Theorem 1.1 establishes coverage at fifteen degrees. Proposition 6.6 rules out parameters at most 3.6 degrees in the paper’s trim family."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a parameter satisfying $0<t<\\pi/12$ for which the one-sided chord trim $H_t$ covers every unit arc?",
+          "title": "A deeper chord trim of Wetzel’s sector for Moser’s worm problem",
+          "value": "This asks whether the proved fifteen-degree result can be improved within the same one-sided family when reflections are allowed."
+        },
+        "zh": {
+          "statement": "是否存在 $0<t<\\pi/12$，使单侧弦裁剪 $H_t$ 覆盖所有单位弧？",
+          "title": "莫泽蠕虫问题中韦策尔扇形的进一步弦裁剪",
+          "value": "本题检验在允许反射的约定下，能否在同一单侧裁剪族中比已证的十五度结果更进一步。"
+        }
+      }
+    }
+  }
 }
